@@ -3,29 +3,29 @@
     "hp01_betrayal_revenge": {
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
-      "video_count": 199,
-      "current_total_views": 30102,
+      "video_count": 200,
+      "current_total_views": 30366,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 226,
-      "current_total_views": 41316,
+      "video_count": 229,
+      "current_total_views": 41543,
       "current_subscribers": 17
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 228,
-      "current_total_views": 29234,
+      "video_count": 231,
+      "current_total_views": 29697,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 201,
-      "current_total_views": 117852,
+      "video_count": 204,
+      "current_total_views": 118427,
       "current_subscribers": 110
     },
     "hp05_sleep_soundscapes": {
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 247,
-      "current_total_views": 32335,
+      "video_count": 249,
+      "current_total_views": 32450,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 212,
-      "current_total_views": 17912,
+      "video_count": 215,
+      "current_total_views": 17961,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 232,
-      "current_total_views": 36223,
+      "video_count": 234,
+      "current_total_views": 36260,
       "current_subscribers": 57
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 225,
-      "current_total_views": 23486,
-      "current_subscribers": 12
+      "video_count": 227,
+      "current_total_views": 23575,
+      "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 222,
-      "current_total_views": 40428,
+      "video_count": 225,
+      "current_total_views": 40501,
       "current_subscribers": 38
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 252,
-      "current_total_views": 49112,
+      "video_count": 255,
+      "current_total_views": 49144,
       "current_subscribers": 37
     },
     "hp09_kids_cartoon_stories": {
@@ -9039,10 +9039,90 @@
       "watch_minutes": 22,
       "subs_gained": 0,
       "likes": 1
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-11-25",
+      "views": 3,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-11-25",
+      "views": 814,
+      "watch_minutes": 64,
+      "subs_gained": 0,
+      "likes": 4
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-11-25",
+      "views": 1137,
+      "watch_minutes": 87,
+      "subs_gained": 0,
+      "likes": 5
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-11-25",
+      "views": 1212,
+      "watch_minutes": 186,
+      "subs_gained": 0,
+      "likes": 9
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-11-25",
+      "views": 189,
+      "watch_minutes": 12,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-11-25",
+      "views": 80,
+      "watch_minutes": 9,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-11-25",
+      "views": 223,
+      "watch_minutes": 10,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-11-25",
+      "views": 179,
+      "watch_minutes": 7,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-11-25",
+      "views": 161,
+      "watch_minutes": 8,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-11-25",
+      "views": 434,
+      "watch_minutes": 33,
+      "subs_gained": 0,
+      "likes": 3
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-11-27T14:40:10.469667Z",
+  "last_updated": "2026-11-28T13:51:33.634443Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9072,7 +9152,7 @@
       {
         "id": "dV8e7tFmYwA",
         "title": "I Hid My Husband\u2019s Cheating Proof Inside a $12,000 Wedding Cake \ud83c\udf82",
-        "views": 264,
+        "views": 265,
         "avg_view_pct": 58.06
       },
       {
@@ -9128,7 +9208,7 @@
       {
         "id": "EGPJcKG4Wm4",
         "title": "Did The GPS Reveal the Mower\u2019s Secret Trail? The Judge\u2019s Shocking Verdict?",
-        "views": 1002,
+        "views": 1003,
         "avg_view_pct": 56.31
       },
       {
@@ -9182,6 +9262,12 @@
         "avg_view_pct": 34.09
       },
       {
+        "id": "ges4g0te84E",
+        "title": "He Charged Me for a Fake Pool Cleanup\u2014Then Karma Flooded Him!",
+        "views": 834,
+        "avg_view_pct": 31.25
+      },
+      {
         "id": "jH4Hvp6ryoQ",
         "title": "$20 Tip Triggers Dryer Disaster and Catches a Laundry Thief in the Act",
         "views": 712,
@@ -9218,16 +9304,10 @@
         "avg_view_pct": 23.73
       },
       {
-        "id": "7b0QVlA14cA",
-        "title": "Ice\u2011cream cheat gets a slip\u2011n\u2011slide of karma on the sidewalk!",
-        "views": 177,
-        "avg_view_pct": 25.45
-      },
-      {
-        "id": "Bt2yo8bzW8M",
-        "title": "When a $150 dog\u2011walking gig turns into a deadly bridge collapse",
-        "views": 174,
-        "avg_view_pct": 45.21
+        "id": "bv3l9FLpVw4",
+        "title": "Painter's $1,200 Invoice Causes Roof Collapse\u2014Karma Hits the \u201cPro\u201d Crew Hard",
+        "views": 219,
+        "avg_view_pct": 35.38
       }
     ],
     "hp04_veteran_kindness": [
@@ -9252,8 +9332,8 @@
       {
         "id": "SEw6L46EPbI",
         "title": "A Soldier\u2019s Name Sparks a Small\u2011Town Miracle\u2014You Won\u2019t Believe Who Pays His Tuition",
-        "views": 1114,
-        "avg_view_pct": 44.37
+        "views": 1117,
+        "avg_view_pct": 44.3
       },
       {
         "id": "xYArdd75RMU",
@@ -9274,6 +9354,12 @@
         "avg_view_pct": 38.74
       },
       {
+        "id": "Qt0hhvKCZKw",
+        "title": "Veteran\u2019s surprise hike: old squad reunites on the Blue Ridge for an unexpected salute",
+        "views": 964,
+        "avg_view_pct": 40.18
+      },
+      {
         "id": "KyVoah9Wotk",
         "title": "Veteran Finds Wallet, Gets a Life\u2011Changing Gift From a College Student\u2014What Happens Next?",
         "views": 896,
@@ -9284,12 +9370,6 @@
         "title": "Veteran Receives a Shocking Laundromat Gift That Changes Everything",
         "views": 833,
         "avg_view_pct": 47.07
-      },
-      {
-        "id": "YoOlfkA7DcM",
-        "title": "She guessed his veteran past and covered his dog's life\u2011saving surgery\u2014no questions asked",
-        "views": 814,
-        "avg_view_pct": 48.83
       }
     ],
     "hp06_literary_analysis": [
@@ -9314,8 +9394,8 @@
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 583,
-        "avg_view_pct": 33.63
+        "views": 585,
+        "avg_view_pct": 33.79
       },
       {
         "id": "mz5dCSE6gRY",
@@ -9358,8 +9438,8 @@
       {
         "id": "s5TNGs7Nnr4",
         "title": "Morrisons' 40% Crash: How One Glitch Triggered a Retail Empire's Collapse",
-        "views": 167,
-        "avg_view_pct": 42.71
+        "views": 216,
+        "avg_view_pct": 40.32
       },
       {
         "id": "x4IUQMhWdSA",
@@ -9430,9 +9510,15 @@
         "avg_view_pct": 24.03
       },
       {
+        "id": "LTWM_6oHD50",
+        "title": "How to Use \u201cSave the Day\u201d Like a Native Speaker\u2014and Wow Everyone!",
+        "views": 124,
+        "avg_view_pct": 47.53
+      },
+      {
         "id": "DiNFs6Ynekw",
         "title": "What \u201cBite the Bullet\u201d Actually Means \u2013 The Surprising Truth Behind This Phrase!",
-        "views": 117,
+        "views": 118,
         "avg_view_pct": 23.23
       },
       {
@@ -9444,13 +9530,13 @@
       {
         "id": "9kuZi2qjL_A",
         "title": "What Does \u201cHit the Books\u201d Really Mean? \ud83e\udd14",
-        "views": 90,
+        "views": 88,
         "avg_view_pct": 380.72
       },
       {
         "id": "GZ5FLjPofvs",
         "title": "The secret word that makes you sound genuinely excited about the future!",
-        "views": 88,
+        "views": 87,
         "avg_view_pct": 212.41
       },
       {
@@ -9460,22 +9546,16 @@
         "avg_view_pct": 32.61
       },
       {
-        "id": "LTWM_6oHD50",
-        "title": "How to Use \u201cSave the Day\u201d Like a Native Speaker\u2014and Wow Everyone!",
-        "views": 83,
-        "avg_view_pct": 53.290000000000006
+        "id": "J-3gPlRfzag",
+        "title": "What Does \u201cTake the Plunge\u201d Really Mean? Find Out!",
+        "views": 76,
+        "avg_view_pct": 48.26
       },
       {
         "id": "0ENC8THOmTo",
         "title": "What does \u201cgo the extra mile\u201d really mean? Discover the secret behind this idiom!",
-        "views": 75,
+        "views": 74,
         "avg_view_pct": 36.31
-      },
-      {
-        "id": "ndLjT2XM_Fg",
-        "title": "What Does \u201cBurn the Midnight Oil\u201d Really Mean? Find Out!",
-        "views": 70,
-        "avg_view_pct": 38.91
       }
     ],
     "ch01_ai_asmr": [
@@ -9494,8 +9574,8 @@
       {
         "id": "329skSJyQdY",
         "title": "What\u2019s the hidden sound when soap, slime, and kinetic sand collide?",
-        "views": 540,
-        "avg_view_pct": 49.44
+        "views": 502,
+        "avg_view_pct": 49.63
       },
       {
         "id": "hTdb85vuhNk",
@@ -9512,7 +9592,7 @@
       {
         "id": "1853uRC4gFg",
         "title": "What secret does a teal droplet reveal on a marble surface?",
-        "views": 173,
+        "views": 172,
         "avg_view_pct": 41.8
       },
       {
@@ -9534,10 +9614,10 @@
         "avg_view_pct": 29.15
       },
       {
-        "id": "px6BNI-svfM",
-        "title": "What Secrets Unfold When Beads Roll Like Tiny Moons on Marble?",
-        "views": 102,
-        "avg_view_pct": 28.7
+        "id": "z70Dp1Lh52U",
+        "title": "What Happens When a Blade Slices Ivory Soap, Sand & Glass?",
+        "views": 113,
+        "avg_view_pct": 45.8
       }
     ],
     "ch03_hindu_mythology": [
@@ -9556,7 +9636,7 @@
       {
         "id": "7FxRnw67pc0",
         "title": "How a newborn as massive as a hill became Bhima, the fiercest Pandava warrior?",
-        "views": 596,
+        "views": 597,
         "avg_view_pct": 98.79
       },
       {
@@ -9568,8 +9648,8 @@
       {
         "id": "YZ0U2VckiwY",
         "title": "Yudhishthira\u2019s Secret Vow That Saved a Kingdom\u2014What He Swore to Dharma?",
-        "views": 520,
-        "avg_view_pct": 45.78
+        "views": 524,
+        "avg_view_pct": 45.41
       },
       {
         "id": "SChe9Um634I",
@@ -9590,16 +9670,16 @@
         "avg_view_pct": 50.080000000000005
       },
       {
+        "id": "-Nk3piRNZtc",
+        "title": "The Secret Blessing That Saved Karna in the Heat of Kurukshetra?",
+        "views": 232,
+        "avg_view_pct": 30.990000000000002
+      },
+      {
         "id": "6cQQ8YQaplU",
         "title": "Abhimanyu\u2019s Forbidden Call: How a Secret Vow Reversed the Chakravy\u016bha Endgame?",
         "views": 220,
         "avg_view_pct": 30.630000000000003
-      },
-      {
-        "id": "BbLaFPXXBFU",
-        "title": "How Arjuna\u2019s divine bow turned a forest fire into his war destiny",
-        "views": 220,
-        "avg_view_pct": 57.06
       }
     ],
     "ch06_eastern_philosophy": [
@@ -9618,8 +9698,8 @@
       {
         "id": "Vd_PRPuRh1c",
         "title": "The coffee mug that filled itself reveals the hidden power of letting go",
-        "views": 551,
-        "avg_view_pct": 34.5
+        "views": 552,
+        "avg_view_pct": 34.82
       },
       {
         "id": "sh7Z_roAOOM",
@@ -9636,8 +9716,14 @@
       {
         "id": "i3G5kliD2CI",
         "title": "The Stone That Said \u201cI\u2019m Weightless\u201d \u2013 What the Monk Learned About Our Hidden Burdens",
-        "views": 408,
-        "avg_view_pct": 65.1
+        "views": 394,
+        "avg_view_pct": 65.74
+      },
+      {
+        "id": "IiFxYT_3cwI",
+        "title": "When the River Ran Backwards, This Jogger Stayed Calm\u2014What Happened Next?",
+        "views": 385,
+        "avg_view_pct": 47.91
       },
       {
         "id": "ymF_CV4iNxk",
@@ -9656,12 +9742,6 @@
         "title": "What Happens When a Monk Turns a Lantern Inside on a Busy Subway?",
         "views": 232,
         "avg_view_pct": 37.79
-      },
-      {
-        "id": "Eizz--TJ9hM",
-        "title": "How a coffee spill revealed the secret to staying unbreakable during life\u2019s storms",
-        "views": 229,
-        "avg_view_pct": 73.65
       }
     ]
   }
