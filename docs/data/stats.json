@@ -4,28 +4,28 @@
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
       "video_count": 200,
-      "current_total_views": 30370,
+      "current_total_views": 30372,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 232,
-      "current_total_views": 41585,
+      "video_count": 235,
+      "current_total_views": 41701,
       "current_subscribers": 17
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 234,
-      "current_total_views": 29885,
+      "video_count": 237,
+      "current_total_views": 29955,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 207,
-      "current_total_views": 119287,
+      "video_count": 210,
+      "current_total_views": 119657,
       "current_subscribers": 110
     },
     "hp05_sleep_soundscapes": {
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 253,
-      "current_total_views": 32558,
+      "video_count": 256,
+      "current_total_views": 32674,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 218,
-      "current_total_views": 18330,
+      "video_count": 221,
+      "current_total_views": 18490,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 237,
-      "current_total_views": 36286,
+      "video_count": 240,
+      "current_total_views": 36447,
       "current_subscribers": 57
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 231,
-      "current_total_views": 23650,
+      "video_count": 234,
+      "current_total_views": 23670,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 228,
-      "current_total_views": 40591,
+      "video_count": 231,
+      "current_total_views": 40800,
       "current_subscribers": 38
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 257,
-      "current_total_views": 49216,
+      "video_count": 261,
+      "current_total_views": 49265,
       "current_subscribers": 37
     },
     "hp09_kids_cartoon_stories": {
@@ -9199,10 +9199,90 @@
       "watch_minutes": 8,
       "subs_gained": 0,
       "likes": 2
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-11-27",
+      "views": 262,
+      "watch_minutes": 20,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-11-27",
+      "views": 216,
+      "watch_minutes": 9,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-11-27",
+      "views": 355,
+      "watch_minutes": 16,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-11-27",
+      "views": 474,
+      "watch_minutes": 77,
+      "subs_gained": 0,
+      "likes": 4
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-11-27",
+      "views": 102,
+      "watch_minutes": 62,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-11-27",
+      "views": 71,
+      "watch_minutes": 19,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-11-27",
+      "views": 31,
+      "watch_minutes": 1,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-11-27",
+      "views": 38,
+      "watch_minutes": 1,
+      "subs_gained": 1,
+      "likes": 1
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-11-27",
+      "views": 91,
+      "watch_minutes": 4,
+      "subs_gained": 1,
+      "likes": 2
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-11-27",
+      "views": 64,
+      "watch_minutes": 4,
+      "subs_gained": 0,
+      "likes": 0
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-11-29T13:56:50.195363Z",
+  "last_updated": "2026-11-30T16:32:27.578814Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9248,6 +9328,12 @@
         "avg_view_pct": 63.86999999999999
       },
       {
+        "id": "NlU1AvCnilQ",
+        "title": "How I Sabotaged a $3M Wedding Cake and Took My Rival\u2019s Career",
+        "views": 251,
+        "avg_view_pct": 71.78
+      },
+      {
         "id": "jPPP9tEBJws",
         "title": "I slipped poison into my rival\u2019s dress\u2014did it really land me the top spot?",
         "views": 243,
@@ -9258,12 +9344,6 @@
         "title": "How I Poisoned a Rival at a Billionaire Gala and Walked Away With $2\u202fMillion",
         "views": 201,
         "avg_view_pct": 62.83
-      },
-      {
-        "id": "YVRXZk1DOnQ",
-        "title": "Caught at 2\u202fAM: How a secret text exposed the $1,200 dress he stole and his crimes",
-        "views": 187,
-        "avg_view_pct": 46.67
       }
     ],
     "hp02_court_drama": [
@@ -9330,6 +9410,12 @@
     ],
     "hp03_karma_justice": [
       {
+        "id": "ges4g0te84E",
+        "title": "He Charged Me for a Fake Pool Cleanup\u2014Then Karma Flooded Him!",
+        "views": 1012,
+        "avg_view_pct": 29.57
+      },
+      {
         "id": "SM5U1sAchDQ",
         "title": "Parking Ticket Man Saves Me From Falling Concrete\u2014Karma Strikes!",
         "views": 1007,
@@ -9340,12 +9426,6 @@
         "title": "Groomer charges $250, then saves pup from salon fire \u2013 karma strikes!",
         "views": 930,
         "avg_view_pct": 34.09
-      },
-      {
-        "id": "ges4g0te84E",
-        "title": "He Charged Me for a Fake Pool Cleanup\u2014Then Karma Flooded Him!",
-        "views": 838,
-        "avg_view_pct": 31.16
       },
       {
         "id": "jH4Hvp6ryoQ",
@@ -9386,8 +9466,8 @@
       {
         "id": "bv3l9FLpVw4",
         "title": "Painter's $1,200 Invoice Causes Roof Collapse\u2014Karma Hits the \u201cPro\u201d Crew Hard",
-        "views": 220,
-        "avg_view_pct": 35.38
+        "views": 222,
+        "avg_view_pct": 35.51
       }
     ],
     "hp04_veteran_kindness": [
@@ -9436,8 +9516,8 @@
       {
         "id": "Qt0hhvKCZKw",
         "title": "Veteran\u2019s surprise hike: old squad reunites on the Blue Ridge for an unexpected salute",
-        "views": 1009,
-        "avg_view_pct": 40.52
+        "views": 1003,
+        "avg_view_pct": 40.47
       },
       {
         "id": "KyVoah9Wotk",
@@ -9456,7 +9536,7 @@
       {
         "id": "v6285qInf64",
         "title": "The Pocketwatch That Swallows Memory\u2014What Happens When Time Stops?",
-        "views": 1078,
+        "views": 1081,
         "avg_view_pct": 33.29
       },
       {
@@ -9474,8 +9554,8 @@
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 587,
-        "avg_view_pct": 33.83
+        "views": 592,
+        "avg_view_pct": 33.99
       },
       {
         "id": "mz5dCSE6gRY",
@@ -9518,7 +9598,7 @@
       {
         "id": "s5TNGs7Nnr4",
         "title": "Morrisons' 40% Crash: How One Glitch Triggered a Retail Empire's Collapse",
-        "views": 228,
+        "views": 230,
         "avg_view_pct": 39.08
       },
       {
@@ -9580,13 +9660,13 @@
       {
         "id": "Z6flq6cWRnU",
         "title": "What Happens When You Actually Take the Bull by the Horns?",
-        "views": 257,
+        "views": 258,
         "avg_view_pct": 36.08
       },
       {
         "id": "LTWM_6oHD50",
         "title": "How to Use \u201cSave the Day\u201d Like a Native Speaker\u2014and Wow Everyone!",
-        "views": 133,
+        "views": 132,
         "avg_view_pct": 43.54
       },
       {
@@ -9598,13 +9678,13 @@
       {
         "id": "DiNFs6Ynekw",
         "title": "What \u201cBite the Bullet\u201d Actually Means \u2013 The Surprising Truth Behind This Phrase!",
-        "views": 118,
+        "views": 119,
         "avg_view_pct": 23.23
       },
       {
         "id": "DDD0tdsBx74",
         "title": "Why Do We Keep \u201cBeating Around the Bush\u201d? Learn the Real Meaning in 30 Seconds!",
-        "views": 98,
+        "views": 101,
         "avg_view_pct": 27.250000000000004
       },
       {
@@ -9628,8 +9708,8 @@
       {
         "id": "J-3gPlRfzag",
         "title": "What Does \u201cTake the Plunge\u201d Really Mean? Find Out!",
-        "views": 84,
-        "avg_view_pct": 48.26
+        "views": 82,
+        "avg_view_pct": 46.36
       },
       {
         "id": "0ENC8THOmTo",
@@ -9660,8 +9740,8 @@
       {
         "id": "chFgBPths5Y",
         "title": "What Secrets Hide in Lavender Slime Flowing Over Glass?",
-        "views": 330,
-        "avg_view_pct": 29.600000000000005
+        "views": 340,
+        "avg_view_pct": 30.19
       },
       {
         "id": "hTdb85vuhNk",
@@ -9704,7 +9784,7 @@
       {
         "id": "gbnOXRYGY1Q",
         "title": "How a secret chant saved a cursed prince from a deadly serpent bite?",
-        "views": 767,
+        "views": 768,
         "avg_view_pct": 49.12
       },
       {
@@ -9784,7 +9864,7 @@
       {
         "id": "sh7Z_roAOOM",
         "title": "What Happens When a Cracked Teacup Starts Singing?",
-        "views": 507,
+        "views": 508,
         "avg_view_pct": 29.770000000000003
       },
       {
@@ -9802,7 +9882,7 @@
       {
         "id": "IiFxYT_3cwI",
         "title": "When the River Ran Backwards, This Jogger Stayed Calm\u2014What Happened Next?",
-        "views": 388,
+        "views": 376,
         "avg_view_pct": 48.02
       },
       {
