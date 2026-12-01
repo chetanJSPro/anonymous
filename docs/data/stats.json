@@ -4,28 +4,28 @@
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
       "video_count": 200,
-      "current_total_views": 30372,
+      "current_total_views": 30374,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 235,
-      "current_total_views": 41701,
+      "video_count": 238,
+      "current_total_views": 41884,
       "current_subscribers": 17
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 237,
-      "current_total_views": 29955,
+      "video_count": 240,
+      "current_total_views": 30075,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 210,
-      "current_total_views": 119657,
+      "video_count": 213,
+      "current_total_views": 119851,
       "current_subscribers": 110
     },
     "hp05_sleep_soundscapes": {
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 256,
-      "current_total_views": 32674,
+      "video_count": 259,
+      "current_total_views": 32805,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 221,
-      "current_total_views": 18490,
+      "video_count": 223,
+      "current_total_views": 18556,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 240,
-      "current_total_views": 36447,
+      "video_count": 243,
+      "current_total_views": 36485,
       "current_subscribers": 57
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 234,
-      "current_total_views": 23670,
+      "video_count": 237,
+      "current_total_views": 23700,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 231,
-      "current_total_views": 40800,
+      "video_count": 234,
+      "current_total_views": 40972,
       "current_subscribers": 38
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 261,
-      "current_total_views": 49265,
+      "video_count": 264,
+      "current_total_views": 49405,
       "current_subscribers": 37
     },
     "hp09_kids_cartoon_stories": {
@@ -9279,10 +9279,170 @@
       "watch_minutes": 4,
       "subs_gained": 0,
       "likes": 0
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-11-28",
+      "views": 4,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-11-29",
+      "views": 1,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-11-28",
+      "views": 35,
+      "watch_minutes": 2,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-11-29",
+      "views": 167,
+      "watch_minutes": 11,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-11-28",
+      "views": 169,
+      "watch_minutes": 4,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-11-29",
+      "views": 91,
+      "watch_minutes": 4,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-11-28",
+      "views": 806,
+      "watch_minutes": 74,
+      "subs_gained": 0,
+      "likes": 4
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-11-29",
+      "views": 198,
+      "watch_minutes": 23,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-11-28",
+      "views": 127,
+      "watch_minutes": 11,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-11-29",
+      "views": 137,
+      "watch_minutes": 11,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-11-28",
+      "views": 400,
+      "watch_minutes": 42,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-11-29",
+      "views": 143,
+      "watch_minutes": 25,
+      "subs_gained": 0,
+      "likes": 3
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-11-28",
+      "views": 36,
+      "watch_minutes": 2,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-11-29",
+      "views": 155,
+      "watch_minutes": 9,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-11-28",
+      "views": 53,
+      "watch_minutes": 1,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-11-29",
+      "views": 34,
+      "watch_minutes": 2,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-11-28",
+      "views": 59,
+      "watch_minutes": 4,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-11-29",
+      "views": 280,
+      "watch_minutes": 28,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-11-28",
+      "views": 49,
+      "watch_minutes": 3,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-11-29",
+      "views": 73,
+      "watch_minutes": 6,
+      "subs_gained": 0,
+      "likes": 0
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-11-30T16:32:27.578814Z",
+  "last_updated": "2026-12-01T23:26:40.230021Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9330,7 +9490,7 @@
       {
         "id": "NlU1AvCnilQ",
         "title": "How I Sabotaged a $3M Wedding Cake and Took My Rival\u2019s Career",
-        "views": 251,
+        "views": 253,
         "avg_view_pct": 71.78
       },
       {
@@ -9412,7 +9572,7 @@
       {
         "id": "ges4g0te84E",
         "title": "He Charged Me for a Fake Pool Cleanup\u2014Then Karma Flooded Him!",
-        "views": 1012,
+        "views": 1013,
         "avg_view_pct": 29.57
       },
       {
@@ -9424,7 +9584,7 @@
       {
         "id": "iyOXqXnC_no",
         "title": "Groomer charges $250, then saves pup from salon fire \u2013 karma strikes!",
-        "views": 930,
+        "views": 932,
         "avg_view_pct": 34.09
       },
       {
@@ -9536,7 +9696,7 @@
       {
         "id": "v6285qInf64",
         "title": "The Pocketwatch That Swallows Memory\u2014What Happens When Time Stops?",
-        "views": 1081,
+        "views": 1082,
         "avg_view_pct": 33.29
       },
       {
@@ -9548,14 +9708,14 @@
       {
         "id": "R72_SA4QSSM",
         "title": "The Schoolyard Game That Counts Lives \u2013 Why Ishiguro\u2019s Clones Feel More Human",
-        "views": 729,
-        "avg_view_pct": 38.38
+        "views": 731,
+        "avg_view_pct": 38.39
       },
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 592,
-        "avg_view_pct": 33.99
+        "views": 593,
+        "avg_view_pct": 33.92
       },
       {
         "id": "mz5dCSE6gRY",
@@ -9572,7 +9732,7 @@
       {
         "id": "6dd3fbAqf1I",
         "title": "What Da Vinci\u2019s Secret \u201cKey\u201d Reveals About Religion, Science & Power\u3011",
-        "views": 231,
+        "views": 232,
         "avg_view_pct": 55.44
       },
       {
@@ -9596,9 +9756,15 @@
     ],
     "hp07_senior_longevity": [
       {
+        "id": "bmwHEl9ZwfY",
+        "title": "Did Sweetgreen Really Face a $2\u202fBillion Disaster? The Truth Revealed",
+        "views": 305,
+        "avg_view_pct": 35.08
+      },
+      {
         "id": "s5TNGs7Nnr4",
         "title": "Morrisons' 40% Crash: How One Glitch Triggered a Retail Empire's Collapse",
-        "views": 230,
+        "views": 234,
         "avg_view_pct": 39.08
       },
       {
@@ -9648,12 +9814,6 @@
         "title": "How a $400M Fake Sales Surge Destroyed Luckin Coffee\u2019s $6B Empire",
         "views": 85,
         "avg_view_pct": 90.02
-      },
-      {
-        "id": "ETE2JDv3VFs",
-        "title": "How a $2\u202fB Run Crushed $250\u202fB in Deposits and Toppled Silicon Valley Bank",
-        "views": 81,
-        "avg_view_pct": 52.47999999999999
       }
     ],
     "hp08_english_learning": [
@@ -9702,13 +9862,13 @@
       {
         "id": "WP7dCVArGWs",
         "title": "What Does \u201cHit the Road\u201d Actually Mean? Learn This Travel Idiom Fast",
-        "views": 86,
+        "views": 87,
         "avg_view_pct": 32.61
       },
       {
         "id": "J-3gPlRfzag",
         "title": "What Does \u201cTake the Plunge\u201d Really Mean? Find Out!",
-        "views": 82,
+        "views": 84,
         "avg_view_pct": 46.36
       },
       {
@@ -9740,7 +9900,7 @@
       {
         "id": "chFgBPths5Y",
         "title": "What Secrets Hide in Lavender Slime Flowing Over Glass?",
-        "views": 340,
+        "views": 342,
         "avg_view_pct": 30.19
       },
       {
@@ -9790,7 +9950,7 @@
       {
         "id": "ZpuRSn90r6M",
         "title": "How a Secret Mantra Saved the Pandavas from an Invisible Forest Fire",
-        "views": 699,
+        "views": 700,
         "avg_view_pct": 35.12
       },
       {
@@ -9876,20 +10036,20 @@
       {
         "id": "i3G5kliD2CI",
         "title": "The Stone That Said \u201cI\u2019m Weightless\u201d \u2013 What the Monk Learned About Our Hidden Burdens",
-        "views": 395,
-        "avg_view_pct": 65.74
+        "views": 396,
+        "avg_view_pct": 65.44
       },
       {
         "id": "IiFxYT_3cwI",
         "title": "When the River Ran Backwards, This Jogger Stayed Calm\u2014What Happened Next?",
-        "views": 376,
+        "views": 377,
         "avg_view_pct": 48.02
       },
       {
         "id": "ymF_CV4iNxk",
         "title": "What a Broken Kite Taught This Monk About True Freedom",
-        "views": 301,
-        "avg_view_pct": 50.79
+        "views": 305,
+        "avg_view_pct": 51.68000000000001
       },
       {
         "id": "tg19wKoJqQA",
