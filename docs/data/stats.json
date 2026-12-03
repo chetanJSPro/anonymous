@@ -10,22 +10,22 @@
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 238,
-      "current_total_views": 41884,
+      "video_count": 241,
+      "current_total_views": 42028,
       "current_subscribers": 17
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 240,
-      "current_total_views": 30075,
+      "video_count": 241,
+      "current_total_views": 30273,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 213,
-      "current_total_views": 119851,
+      "video_count": 216,
+      "current_total_views": 119967,
       "current_subscribers": 110
     },
     "hp05_sleep_soundscapes": {
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 259,
-      "current_total_views": 32805,
+      "video_count": 261,
+      "current_total_views": 32887,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 223,
-      "current_total_views": 18556,
+      "video_count": 226,
+      "current_total_views": 18697,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 243,
-      "current_total_views": 36485,
+      "video_count": 246,
+      "current_total_views": 36514,
       "current_subscribers": 57
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 237,
-      "current_total_views": 23700,
+      "video_count": 240,
+      "current_total_views": 23730,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 234,
-      "current_total_views": 40972,
+      "video_count": 237,
+      "current_total_views": 41088,
       "current_subscribers": 38
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 264,
-      "current_total_views": 49405,
+      "video_count": 267,
+      "current_total_views": 49451,
       "current_subscribers": 37
     },
     "hp09_kids_cartoon_stories": {
@@ -9439,10 +9439,90 @@
       "watch_minutes": 6,
       "subs_gained": 0,
       "likes": 0
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-11-30",
+      "views": 2,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-11-30",
+      "views": 101,
+      "watch_minutes": 5,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-11-30",
+      "views": 78,
+      "watch_minutes": 3,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-11-30",
+      "views": 126,
+      "watch_minutes": 23,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-11-30",
+      "views": 62,
+      "watch_minutes": 5,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-11-30",
+      "views": 33,
+      "watch_minutes": 5,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-11-30",
+      "views": 16,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-11-30",
+      "views": 9,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-11-30",
+      "views": 67,
+      "watch_minutes": 5,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-11-30",
+      "views": 85,
+      "watch_minutes": 7,
+      "subs_gained": 0,
+      "likes": 0
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-12-01T23:26:40.230021Z",
+  "last_updated": "2026-12-03T04:34:50.725876Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9490,7 +9570,7 @@
       {
         "id": "NlU1AvCnilQ",
         "title": "How I Sabotaged a $3M Wedding Cake and Took My Rival\u2019s Career",
-        "views": 253,
+        "views": 250,
         "avg_view_pct": 71.78
       },
       {
@@ -9572,7 +9652,7 @@
       {
         "id": "ges4g0te84E",
         "title": "He Charged Me for a Fake Pool Cleanup\u2014Then Karma Flooded Him!",
-        "views": 1013,
+        "views": 1012,
         "avg_view_pct": 29.57
       },
       {
@@ -9668,15 +9748,9 @@
         "avg_view_pct": 59.58
       },
       {
-        "id": "KrCxKPFZIiU",
-        "title": "Veteran\u2019s surprise ice\u2011cream gift turns a summer day into a miracle",
-        "views": 1061,
-        "avg_view_pct": 38.74
-      },
-      {
         "id": "Qt0hhvKCZKw",
         "title": "Veteran\u2019s surprise hike: old squad reunites on the Blue Ridge for an unexpected salute",
-        "views": 1003,
+        "views": 1004,
         "avg_view_pct": 40.47
       },
       {
@@ -9690,6 +9764,12 @@
         "title": "Veteran Receives a Shocking Laundromat Gift That Changes Everything",
         "views": 833,
         "avg_view_pct": 47.07
+      },
+      {
+        "id": "YoOlfkA7DcM",
+        "title": "She guessed his veteran past and covered his dog's life\u2011saving surgery\u2014no questions asked",
+        "views": 814,
+        "avg_view_pct": 48.83
       }
     ],
     "hp06_literary_analysis": [
@@ -9714,7 +9794,7 @@
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 593,
+        "views": 595,
         "avg_view_pct": 33.92
       },
       {
@@ -9758,7 +9838,7 @@
       {
         "id": "bmwHEl9ZwfY",
         "title": "Did Sweetgreen Really Face a $2\u202fBillion Disaster? The Truth Revealed",
-        "views": 305,
+        "views": 294,
         "avg_view_pct": 35.08
       },
       {
@@ -9956,7 +10036,7 @@
       {
         "id": "7FxRnw67pc0",
         "title": "How a newborn as massive as a hill became Bhima, the fiercest Pandava warrior?",
-        "views": 598,
+        "views": 600,
         "avg_view_pct": 98.79
       },
       {
