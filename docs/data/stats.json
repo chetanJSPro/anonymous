@@ -3,29 +3,29 @@
     "hp01_betrayal_revenge": {
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
-      "video_count": 200,
-      "current_total_views": 30374,
+      "video_count": 201,
+      "current_total_views": 30428,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 241,
-      "current_total_views": 42028,
+      "video_count": 243,
+      "current_total_views": 42564,
       "current_subscribers": 17
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 241,
-      "current_total_views": 30273,
+      "video_count": 243,
+      "current_total_views": 30340,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 216,
-      "current_total_views": 119967,
+      "video_count": 218,
+      "current_total_views": 120675,
       "current_subscribers": 110
     },
     "hp05_sleep_soundscapes": {
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 261,
-      "current_total_views": 32887,
+      "video_count": 264,
+      "current_total_views": 32988,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 226,
-      "current_total_views": 18697,
+      "video_count": 227,
+      "current_total_views": 18954,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 246,
-      "current_total_views": 36514,
+      "video_count": 249,
+      "current_total_views": 36667,
       "current_subscribers": 57
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 240,
-      "current_total_views": 23730,
+      "video_count": 243,
+      "current_total_views": 24175,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 237,
-      "current_total_views": 41088,
-      "current_subscribers": 38
+      "video_count": 240,
+      "current_total_views": 42101,
+      "current_subscribers": 41
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 267,
-      "current_total_views": 49451,
+      "video_count": 270,
+      "current_total_views": 49676,
       "current_subscribers": 37
     },
     "hp09_kids_cartoon_stories": {
@@ -9519,10 +9519,90 @@
       "watch_minutes": 7,
       "subs_gained": 0,
       "likes": 0
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-12-01",
+      "views": 0,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-12-01",
+      "views": 172,
+      "watch_minutes": 9,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-12-01",
+      "views": 199,
+      "watch_minutes": 8,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-12-01",
+      "views": 98,
+      "watch_minutes": 11,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-12-01",
+      "views": 76,
+      "watch_minutes": 6,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-12-01",
+      "views": 112,
+      "watch_minutes": 17,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-12-01",
+      "views": 32,
+      "watch_minutes": 2,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-12-01",
+      "views": 32,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-12-01",
+      "views": 113,
+      "watch_minutes": 6,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-12-01",
+      "views": 51,
+      "watch_minutes": 4,
+      "subs_gained": 0,
+      "likes": 0
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-12-03T04:34:50.725876Z",
+  "last_updated": "2026-12-04T05:42:57.697341Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9750,8 +9830,8 @@
       {
         "id": "Qt0hhvKCZKw",
         "title": "Veteran\u2019s surprise hike: old squad reunites on the Blue Ridge for an unexpected salute",
-        "views": 1004,
-        "avg_view_pct": 40.47
+        "views": 1006,
+        "avg_view_pct": 40.41
       },
       {
         "id": "KyVoah9Wotk",
@@ -9794,13 +9874,13 @@
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 595,
+        "views": 598,
         "avg_view_pct": 33.92
       },
       {
         "id": "mz5dCSE6gRY",
         "title": "How Murakami\u2019s Lanterns Map Memory and Uncover Hidden Truths?",
-        "views": 341,
+        "views": 342,
         "avg_view_pct": 37.15
       },
       {
@@ -9839,12 +9919,12 @@
         "id": "bmwHEl9ZwfY",
         "title": "Did Sweetgreen Really Face a $2\u202fBillion Disaster? The Truth Revealed",
         "views": 294,
-        "avg_view_pct": 35.08
+        "avg_view_pct": 35.58
       },
       {
         "id": "s5TNGs7Nnr4",
         "title": "Morrisons' 40% Crash: How One Glitch Triggered a Retail Empire's Collapse",
-        "views": 234,
+        "views": 237,
         "avg_view_pct": 39.08
       },
       {
@@ -9890,10 +9970,10 @@
         "avg_view_pct": 36.99
       },
       {
-        "id": "iWYBY7y5h8k",
-        "title": "How a $400M Fake Sales Surge Destroyed Luckin Coffee\u2019s $6B Empire",
-        "views": 85,
-        "avg_view_pct": 90.02
+        "id": "iEl__4Hj-hc",
+        "title": "How One Audit Erased \u20ac2.3B: The Wirecard Collapse Explained",
+        "views": 90,
+        "avg_view_pct": 43.78
       }
     ],
     "hp08_english_learning": [
@@ -10024,8 +10104,8 @@
       {
         "id": "gbnOXRYGY1Q",
         "title": "How a secret chant saved a cursed prince from a deadly serpent bite?",
-        "views": 768,
-        "avg_view_pct": 49.12
+        "views": 769,
+        "avg_view_pct": 49.26
       },
       {
         "id": "ZpuRSn90r6M",
@@ -10076,10 +10156,10 @@
         "avg_view_pct": 30.990000000000002
       },
       {
-        "id": "6cQQ8YQaplU",
-        "title": "Abhimanyu\u2019s Forbidden Call: How a Secret Vow Reversed the Chakravy\u016bha Endgame?",
-        "views": 220,
-        "avg_view_pct": 30.630000000000003
+        "id": "BbLaFPXXBFU",
+        "title": "How Arjuna\u2019s divine bow turned a forest fire into his war destiny",
+        "views": 221,
+        "avg_view_pct": 56.14
       }
     ],
     "ch06_eastern_philosophy": [
