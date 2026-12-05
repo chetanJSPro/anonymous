@@ -4,29 +4,29 @@
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
       "video_count": 201,
-      "current_total_views": 30428,
+      "current_total_views": 30446,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 243,
-      "current_total_views": 42564,
+      "video_count": 246,
+      "current_total_views": 42646,
       "current_subscribers": 17
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 243,
-      "current_total_views": 30340,
+      "video_count": 246,
+      "current_total_views": 31199,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 218,
-      "current_total_views": 120675,
-      "current_subscribers": 110
+      "video_count": 221,
+      "current_total_views": 121078,
+      "current_subscribers": 111
     },
     "hp05_sleep_soundscapes": {
       "niche": "Sleep & healing soundscapes",
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 264,
-      "current_total_views": 32988,
+      "video_count": 267,
+      "current_total_views": 34010,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 227,
-      "current_total_views": 18954,
+      "video_count": 229,
+      "current_total_views": 18959,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 249,
-      "current_total_views": 36667,
+      "video_count": 252,
+      "current_total_views": 36884,
       "current_subscribers": 57
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 243,
-      "current_total_views": 24175,
+      "video_count": 246,
+      "current_total_views": 24260,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 240,
-      "current_total_views": 42101,
+      "video_count": 243,
+      "current_total_views": 42386,
       "current_subscribers": 41
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 270,
-      "current_total_views": 49676,
+      "video_count": 273,
+      "current_total_views": 49768,
       "current_subscribers": 37
     },
     "hp09_kids_cartoon_stories": {
@@ -9599,10 +9599,90 @@
       "watch_minutes": 4,
       "subs_gained": 0,
       "likes": 0
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-12-02",
+      "views": 1,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-12-02",
+      "views": 330,
+      "watch_minutes": 20,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-12-02",
+      "views": 36,
+      "watch_minutes": 1,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-12-02",
+      "views": 232,
+      "watch_minutes": 23,
+      "subs_gained": 0,
+      "likes": 3
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-12-02",
+      "views": 113,
+      "watch_minutes": 15,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-12-02",
+      "views": 281,
+      "watch_minutes": 49,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-12-02",
+      "views": 74,
+      "watch_minutes": 6,
+      "subs_gained": 0,
+      "likes": 3
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-12-02",
+      "views": 321,
+      "watch_minutes": 10,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-12-02",
+      "views": 367,
+      "watch_minutes": 22,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-12-02",
+      "views": 122,
+      "watch_minutes": 10,
+      "subs_gained": 0,
+      "likes": 1
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-12-04T05:42:57.697341Z",
+  "last_updated": "2026-12-05T13:59:28.178732Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9698,12 +9778,6 @@
         "avg_view_pct": 46.76
       },
       {
-        "id": "xBDqDhZAUgI",
-        "title": "Caught on Camera: Roommate Tries to Steal $2,000 of Food\u2014Judge Rules in My Favor",
-        "views": 992,
-        "avg_view_pct": 59.13
-      },
-      {
         "id": "9QLJ0vJapSc",
         "title": "How a GPS Collar Destroyed a Dog Bite Lawsuit in Seconds",
         "views": 969,
@@ -9720,6 +9794,12 @@
         "title": "Judge Dismisses Landlord\u2019s Break\u2011In Claim After Lock Audit Trail Exposed",
         "views": 869,
         "avg_view_pct": 53.410000000000004
+      },
+      {
+        "id": "xBDqDhZAUgI",
+        "title": "Caught on Camera: Roommate Tries to Steal $2,000 of Food\u2014Judge Rules in My Favor",
+        "views": 685,
+        "avg_view_pct": 60.42000000000001
       },
       {
         "id": "dYr5TzANufw",
@@ -9786,7 +9866,7 @@
       {
         "id": "bv3l9FLpVw4",
         "title": "Painter's $1,200 Invoice Causes Roof Collapse\u2014Karma Hits the \u201cPro\u201d Crew Hard",
-        "views": 222,
+        "views": 223,
         "avg_view_pct": 35.51
       }
     ],
@@ -9874,7 +9954,7 @@
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 598,
+        "views": 599,
         "avg_view_pct": 33.92
       },
       {
@@ -9886,7 +9966,7 @@
       {
         "id": "NjW5ImjbYak",
         "title": "How a Seamstress\u2019s Needle Became a Secret Weapon in WWII?",
-        "views": 307,
+        "views": 308,
         "avg_view_pct": 39.02
       },
       {
@@ -9904,7 +9984,7 @@
       {
         "id": "DRT7W0Zxh1s",
         "title": "How a Stolen Goldfinch Painting Becomes One Man\u2019s Moral Compass",
-        "views": 196,
+        "views": 197,
         "avg_view_pct": 28.550000000000004
       },
       {
@@ -9924,8 +10004,14 @@
       {
         "id": "s5TNGs7Nnr4",
         "title": "Morrisons' 40% Crash: How One Glitch Triggered a Retail Empire's Collapse",
-        "views": 237,
+        "views": 238,
         "avg_view_pct": 39.08
+      },
+      {
+        "id": "V0PFeYgFT4Y",
+        "title": "Evergrande\u2019s $300\u202fB Debt Vanished: The Collapse That Shook China\u2019s Market",
+        "views": 182,
+        "avg_view_pct": 58.86
       },
       {
         "id": "x4IUQMhWdSA",
@@ -9968,12 +10054,6 @@
         "title": "Why the $11\u202fBillion Debt Drowned Sears After 100 Years of Success",
         "views": 94,
         "avg_view_pct": 36.99
-      },
-      {
-        "id": "iEl__4Hj-hc",
-        "title": "How One Audit Erased \u20ac2.3B: The Wirecard Collapse Explained",
-        "views": 90,
-        "avg_view_pct": 43.78
       }
     ],
     "hp08_english_learning": [
@@ -10064,6 +10144,12 @@
         "avg_view_pct": 30.19
       },
       {
+        "id": "Zj3e-J4ldmA",
+        "title": "What Happens When Silky Slime Meets Chilled Glass? The Mesmerizing Ripple Reveal",
+        "views": 266,
+        "avg_view_pct": 43.07
+      },
+      {
         "id": "hTdb85vuhNk",
         "title": "What magic unfolds when ivory soap meets glowing cobalt slime?",
         "views": 231,
@@ -10092,12 +10178,6 @@
         "title": "What secrets unfold when moonstone sand slides across glass?",
         "views": 134,
         "avg_view_pct": 34.13
-      },
-      {
-        "id": "KOEl9lIFLOs",
-        "title": "What secret does sand reveal when it slides through soap?",
-        "views": 127,
-        "avg_view_pct": 29.15
       }
     ],
     "ch03_hindu_mythology": [
@@ -10152,7 +10232,7 @@
       {
         "id": "-Nk3piRNZtc",
         "title": "The Secret Blessing That Saved Karna in the Heat of Kurukshetra?",
-        "views": 229,
+        "views": 230,
         "avg_view_pct": 30.990000000000002
       },
       {
@@ -10166,7 +10246,7 @@
       {
         "id": "vYWJyIY9o04",
         "title": "When Rain Rises: How a Monk Found Effortless Balance by Letting Go",
-        "views": 917,
+        "views": 918,
         "avg_view_pct": 65
       },
       {
