@@ -3,30 +3,30 @@
     "hp01_betrayal_revenge": {
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
-      "video_count": 201,
-      "current_total_views": 30453,
+      "video_count": 202,
+      "current_total_views": 30457,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 252,
-      "current_total_views": 45032,
+      "video_count": 255,
+      "current_total_views": 45294,
       "current_subscribers": 18
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 252,
-      "current_total_views": 32299,
+      "video_count": 255,
+      "current_total_views": 32443,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 227,
-      "current_total_views": 126295,
-      "current_subscribers": 112
+      "video_count": 230,
+      "current_total_views": 127485,
+      "current_subscribers": 113
     },
     "hp05_sleep_soundscapes": {
       "niche": "Sleep & healing soundscapes",
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 273,
-      "current_total_views": 35164,
+      "video_count": 276,
+      "current_total_views": 35590,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 235,
-      "current_total_views": 20081,
+      "video_count": 238,
+      "current_total_views": 20135,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 258,
-      "current_total_views": 37296,
-      "current_subscribers": 57
+      "video_count": 261,
+      "current_total_views": 37450,
+      "current_subscribers": 60
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 252,
-      "current_total_views": 24662,
+      "video_count": 255,
+      "current_total_views": 24865,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 248,
-      "current_total_views": 43605,
+      "video_count": 251,
+      "current_total_views": 43887,
       "current_subscribers": 42
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 279,
-      "current_total_views": 50929,
+      "video_count": 282,
+      "current_total_views": 51232,
       "current_subscribers": 38
     },
     "hp09_kids_cartoon_stories": {
@@ -9839,10 +9839,90 @@
       "watch_minutes": 15,
       "subs_gained": 1,
       "likes": 6
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-12-05",
+      "views": 2,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-12-05",
+      "views": 2113,
+      "watch_minutes": 239,
+      "subs_gained": 0,
+      "likes": 16
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-12-05",
+      "views": 413,
+      "watch_minutes": 22,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-12-05",
+      "views": 3093,
+      "watch_minutes": 702,
+      "subs_gained": 3,
+      "likes": 36
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-12-05",
+      "views": 404,
+      "watch_minutes": 41,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-12-05",
+      "views": 1040,
+      "watch_minutes": 87,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-12-05",
+      "views": 159,
+      "watch_minutes": 5,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-12-05",
+      "views": 78,
+      "watch_minutes": 1,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-12-05",
+      "views": 149,
+      "watch_minutes": 12,
+      "subs_gained": 1,
+      "likes": 2
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-12-05",
+      "views": 281,
+      "watch_minutes": 18,
+      "subs_gained": 0,
+      "likes": 1
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-12-07T16:38:09.745904Z",
+  "last_updated": "2026-12-08T16:12:02.641448Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -9914,6 +9994,12 @@
         "avg_view_pct": 52.81
       },
       {
+        "id": "zsK-qAA_fUA",
+        "title": "Smart Speaker Saves Me from a $3,100 Noise Lawsuit\u2014Judge Rules in My Favor!",
+        "views": 1067,
+        "avg_view_pct": 57.63
+      },
+      {
         "id": "X8-se-6sIwM",
         "title": "Caught on Camera: Neighbor\u2019s $4,200 Watch Scam Exposes a Shocking Court Twist",
         "views": 1049,
@@ -9924,6 +10010,12 @@
         "title": "Neighbor sues me for a crash\u2014dashcam video shatters his claim!",
         "views": 1039,
         "avg_view_pct": 67.27
+      },
+      {
+        "id": "igq9yeA_Bsg",
+        "title": "Judge Dismisses $3,100 Claim After Shocking Neighbor Box Video",
+        "views": 1006,
+        "avg_view_pct": 53.18999999999999
       },
       {
         "id": "EGPJcKG4Wm4",
@@ -9954,18 +10046,6 @@
         "title": "Judge Dismisses Landlord\u2019s Break\u2011In Claim After Lock Audit Trail Exposed",
         "views": 869,
         "avg_view_pct": 53.410000000000004
-      },
-      {
-        "id": "dYr5TzANufw",
-        "title": "How a Smart Window Uncovered the Landlord\u2019s Fake Theft Claim and Won the Case",
-        "views": 492,
-        "avg_view_pct": 43.68
-      },
-      {
-        "id": "W3fz6pT0SuY",
-        "title": "How a 3\u2011Hour Dishwasher Log Became the Winning Evidence in a $3,200 Neighbor Lawsuit",
-        "views": 383,
-        "avg_view_pct": 46.63
       }
     ],
     "hp03_karma_justice": [
@@ -9984,8 +10064,8 @@
       {
         "id": "Gv_KIuueEuE",
         "title": "He Mocked My $300 View\u2014Then the Balcony Gave Way",
-        "views": 954,
-        "avg_view_pct": 36.41
+        "views": 949,
+        "avg_view_pct": 36.63
       },
       {
         "id": "iyOXqXnC_no",
@@ -10020,8 +10100,8 @@
       {
         "id": "mz2wDTUD13s",
         "title": "They scammed my yard",
-        "views": 271,
-        "avg_view_pct": 34.39
+        "views": 267,
+        "avg_view_pct": 34.13
       },
       {
         "id": "YGdOufaXHiw",
@@ -10062,6 +10142,12 @@
         "avg_view_pct": 76.76
       },
       {
+        "id": "ZnEYwp3mclQ",
+        "title": "Veteran Gets Surprise Choir Reunion in Library Thanks to a Kind Librarian",
+        "views": 1082,
+        "avg_view_pct": 128.39
+      },
+      {
         "id": "sNkvifQhTwc",
         "title": "Veteran Returns Home After a Stranger\u2019s $212 Gift\u2014You Won\u2019t Believe What Happens Next",
         "views": 1071,
@@ -10074,22 +10160,16 @@
         "avg_view_pct": 40.41
       },
       {
-        "id": "KyVoah9Wotk",
-        "title": "Veteran Finds Wallet, Gets a Life\u2011Changing Gift From a College Student\u2014What Happens Next?",
-        "views": 896,
-        "avg_view_pct": 53.67000000000001
+        "id": "N0I7ZIzmq_k",
+        "title": "When a Truck Saves a Life Twice\u2014A Veteran\u2019s Reunion You Must See",
+        "views": 954,
+        "avg_view_pct": 44.54
       },
       {
-        "id": "NdH19msRsik",
-        "title": "Veteran Receives a Shocking Laundromat Gift That Changes Everything",
-        "views": 833,
-        "avg_view_pct": 47.07
-      },
-      {
-        "id": "YoOlfkA7DcM",
-        "title": "She guessed his veteran past and covered his dog's life\u2011saving surgery\u2014no questions asked",
-        "views": 814,
-        "avg_view_pct": 48.83
+        "id": "2buYkiDyE5U",
+        "title": "From Pizza Dough to a Wheelchair: The Veteran\u2019s Homecoming Surprise",
+        "views": 905,
+        "avg_view_pct": 42.48
       }
     ],
     "hp06_literary_analysis": [
@@ -10114,13 +10194,13 @@
       {
         "id": "N_iohB4TYzQ",
         "title": "How a Lost Library Card Becomes the Multiverse\u2019s Secret Weapon?",
-        "views": 704,
+        "views": 697,
         "avg_view_pct": 31.04
       },
       {
         "id": "D8guJ7zoLhk",
         "title": "Atwood\u2019s Gilead Trial: How Hidden Words Toppled a Dystopia",
-        "views": 602,
+        "views": 603,
         "avg_view_pct": 33.85
       },
       {
@@ -10138,8 +10218,8 @@
       {
         "id": "bMoD_BQ1duA",
         "title": "The cracked violin that fuels a secret resistance in occupied France\u2014how does it work?",
-        "views": 256,
-        "avg_view_pct": 39.11
+        "views": 255,
+        "avg_view_pct": 39.52
       },
       {
         "id": "sjN1iCmTKCo",
@@ -10156,6 +10236,12 @@
     ],
     "hp07_senior_longevity": [
       {
+        "id": "6cmyIZHhmnw",
+        "title": "How a $135\u202fMillion Ad Bill Sank Boo.com in One Weekend",
+        "views": 1007,
+        "avg_view_pct": 26.400000000000002
+      },
+      {
         "id": "bmwHEl9ZwfY",
         "title": "Did Sweetgreen Really Face a $2\u202fBillion Disaster? The Truth Revealed",
         "views": 294,
@@ -10170,7 +10256,7 @@
       {
         "id": "V0PFeYgFT4Y",
         "title": "Evergrande\u2019s $300\u202fB Debt Vanished: The Collapse That Shook China\u2019s Market",
-        "views": 183,
+        "views": 184,
         "avg_view_pct": 58.14
       },
       {
@@ -10208,12 +10294,6 @@
         "title": "Why Revolut\u2019s $33B Empire Crumbled Overnight After One ECB Order",
         "views": 96,
         "avg_view_pct": 34.17
-      },
-      {
-        "id": "yQtj6OxGXEw",
-        "title": "Why the $11\u202fBillion Debt Drowned Sears After 100 Years of Success",
-        "views": 94,
-        "avg_view_pct": 36.99
       }
     ],
     "hp08_english_learning": [
@@ -10226,7 +10306,7 @@
       {
         "id": "PAkJiZEUHMM",
         "title": "Why \u201cMake\u201d and \u201cDo\u201d Are Killing Your English Fluency\u2014and How to Fix It",
-        "views": 183,
+        "views": 173,
         "avg_view_pct": 29.01
       },
       {
@@ -10282,7 +10362,7 @@
       {
         "id": "3MK9veuS9mg",
         "title": "Mica Powder Turns Glass into a Mini\u2011Galaxy \u2013 You Won\u2019t Believe the Sound!",
-        "views": 1113,
+        "views": 1114,
         "avg_view_pct": 27.55
       },
       {
@@ -10336,7 +10416,7 @@
       {
         "id": "3Zt7op-cRo4",
         "title": "What Happens When Soap, Sand, and Glowing Slime Collide?",
-        "views": 138,
+        "views": 137,
         "avg_view_pct": 290.32
       }
     ],
@@ -10344,8 +10424,8 @@
       {
         "id": "U4KGiCQZvC8",
         "title": "How Karna\u2019s Stuck Wheel Became His Deadliest Weapon\u3010Mythic Twist\u3011",
-        "views": 905,
-        "avg_view_pct": 30.709999999999997
+        "views": 908,
+        "avg_view_pct": 30.59
       },
       {
         "id": "gbnOXRYGY1Q",
@@ -10366,16 +10446,16 @@
         "avg_view_pct": 98.79
       },
       {
+        "id": "Plkt_22bdRY",
+        "title": "How Ganga\u2019s Secret Vow Turned a Devastating Flood into the Pandavas\u2019 Salvation?",
+        "views": 552,
+        "avg_view_pct": 39.85
+      },
+      {
         "id": "l9IVG1ECMxM",
         "title": "How a newborn\u2019s flute quieted the raging Ganga river?",
         "views": 552,
         "avg_view_pct": 81.46
-      },
-      {
-        "id": "Plkt_22bdRY",
-        "title": "How Ganga\u2019s Secret Vow Turned a Devastating Flood into the Pandavas\u2019 Salvation?",
-        "views": 551,
-        "avg_view_pct": 39.85
       },
       {
         "id": "YZ0U2VckiwY",
@@ -10392,7 +10472,7 @@
       {
         "id": "vHQdY1kFkGM",
         "title": "How a single whisper stopped a fire\u2011born demon and saved Draupadi!",
-        "views": 285,
+        "views": 283,
         "avg_view_pct": 30.97
       },
       {
