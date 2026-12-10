@@ -4,28 +4,28 @@
       "niche": "Betrayal & revenge stories",
       "est_rpm": 12.82,
       "video_count": 203,
-      "current_total_views": 30489,
+      "current_total_views": 30532,
       "current_subscribers": 25
     },
     "hp02_court_drama": {
       "niche": "Court drama stories",
       "est_rpm": 9.03,
-      "video_count": 257,
-      "current_total_views": 45958,
+      "video_count": 260,
+      "current_total_views": 46445,
       "current_subscribers": 18
     },
     "hp03_karma_justice": {
       "niche": "Karma & justice stories",
       "est_rpm": 5.7,
-      "video_count": 258,
-      "current_total_views": 33720,
+      "video_count": 261,
+      "current_total_views": 35316,
       "current_subscribers": 30
     },
     "hp04_veteran_kindness": {
       "niche": "Veteran kindness stories",
       "est_rpm": 7.13,
-      "video_count": 233,
-      "current_total_views": 128744,
+      "video_count": 236,
+      "current_total_views": 130383,
       "current_subscribers": 113
     },
     "hp05_sleep_soundscapes": {
@@ -35,43 +35,43 @@
     "hp06_literary_analysis": {
       "niche": "Literary analysis & book reviews",
       "est_rpm": 9.15,
-      "video_count": 279,
-      "current_total_views": 35777,
+      "video_count": 282,
+      "current_total_views": 37010,
       "current_subscribers": 22
     },
     "hp07_senior_longevity": {
       "niche": "Famous business collapses and corporate downfalls",
       "est_rpm": 6.17,
-      "video_count": 241,
-      "current_total_views": 20354,
+      "video_count": 244,
+      "current_total_views": 20399,
       "current_subscribers": 20
     },
     "hp08_english_learning": {
       "niche": "English learning podcast shorts",
       "est_rpm": 11.88,
-      "video_count": 264,
-      "current_total_views": 37751,
+      "video_count": 267,
+      "current_total_views": 38229,
       "current_subscribers": 61
     },
     "ch01_ai_asmr": {
       "niche": "ch01_ai_asmr",
       "est_rpm": null,
-      "video_count": 258,
-      "current_total_views": 24977,
+      "video_count": 261,
+      "current_total_views": 25013,
       "current_subscribers": 13
     },
     "ch03_hindu_mythology": {
       "niche": "ch03_hindu_mythology",
       "est_rpm": null,
-      "video_count": 254,
-      "current_total_views": 45009,
+      "video_count": 257,
+      "current_total_views": 45951,
       "current_subscribers": 42
     },
     "ch06_eastern_philosophy": {
       "niche": "ch06_eastern_philosophy",
       "est_rpm": null,
-      "video_count": 284,
-      "current_total_views": 51500,
+      "video_count": 287,
+      "current_total_views": 52196,
       "current_subscribers": 38
     },
     "hp09_kids_cartoon_stories": {
@@ -9999,10 +9999,170 @@
       "watch_minutes": 56,
       "subs_gained": 1,
       "likes": 4
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-12-07",
+      "views": 3,
+      "watch_minutes": 0,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp01_betrayal_revenge",
+      "date": "2026-12-08",
+      "views": 73,
+      "watch_minutes": 7,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-12-07",
+      "views": 396,
+      "watch_minutes": 27,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "hp02_court_drama",
+      "date": "2026-12-08",
+      "views": 432,
+      "watch_minutes": 27,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-12-07",
+      "views": 135,
+      "watch_minutes": 8,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "hp03_karma_justice",
+      "date": "2026-12-08",
+      "views": 1547,
+      "watch_minutes": 106,
+      "subs_gained": 0,
+      "likes": 7
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-12-07",
+      "views": 1144,
+      "watch_minutes": 216,
+      "subs_gained": 1,
+      "likes": 11
+    },
+    {
+      "channel": "hp04_veteran_kindness",
+      "date": "2026-12-08",
+      "views": 741,
+      "watch_minutes": 343,
+      "subs_gained": 0,
+      "likes": 8
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-12-07",
+      "views": 311,
+      "watch_minutes": 25,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp06_literary_analysis",
+      "date": "2026-12-08",
+      "views": 519,
+      "watch_minutes": 69,
+      "subs_gained": 0,
+      "likes": 3
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-12-07",
+      "views": 178,
+      "watch_minutes": 9,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp07_senior_longevity",
+      "date": "2026-12-08",
+      "views": 60,
+      "watch_minutes": 5,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-12-07",
+      "views": 191,
+      "watch_minutes": 15,
+      "subs_gained": 3,
+      "likes": 6
+    },
+    {
+      "channel": "hp08_english_learning",
+      "date": "2026-12-08",
+      "views": 263,
+      "watch_minutes": 40,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-12-07",
+      "views": 91,
+      "watch_minutes": 6,
+      "subs_gained": 0,
+      "likes": 1
+    },
+    {
+      "channel": "ch01_ai_asmr",
+      "date": "2026-12-08",
+      "views": 93,
+      "watch_minutes": 3,
+      "subs_gained": 0,
+      "likes": 0
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-12-07",
+      "views": 685,
+      "watch_minutes": 83,
+      "subs_gained": 0,
+      "likes": 4
+    },
+    {
+      "channel": "ch03_hindu_mythology",
+      "date": "2026-12-08",
+      "views": 740,
+      "watch_minutes": 50,
+      "subs_gained": 0,
+      "likes": 8
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-12-07",
+      "views": 300,
+      "watch_minutes": 19,
+      "subs_gained": 0,
+      "likes": 2
+    },
+    {
+      "channel": "ch06_eastern_philosophy",
+      "date": "2026-12-08",
+      "views": 230,
+      "watch_minutes": 11,
+      "subs_gained": 0,
+      "likes": 1
     }
   ],
   "pilot_start": null,
-  "last_updated": "2026-12-09T18:40:40.136056Z",
+  "last_updated": "2026-12-10T20:33:39.250356Z",
   "top_videos": {
     "hp01_betrayal_revenge": [
       {
@@ -10076,8 +10236,8 @@
       {
         "id": "zsK-qAA_fUA",
         "title": "Smart Speaker Saves Me from a $3,100 Noise Lawsuit\u2014Judge Rules in My Favor!",
-        "views": 1075,
-        "avg_view_pct": 57.82000000000001
+        "views": 1074,
+        "avg_view_pct": 57.70000000000001
       },
       {
         "id": "X8-se-6sIwM",
@@ -10094,8 +10254,8 @@
       {
         "id": "igq9yeA_Bsg",
         "title": "Judge Dismisses $3,100 Claim After Shocking Neighbor Box Video",
-        "views": 1022,
-        "avg_view_pct": 53.12
+        "views": 1020,
+        "avg_view_pct": 53.14
       },
       {
         "id": "EGPJcKG4Wm4",
@@ -10142,16 +10302,16 @@
         "avg_view_pct": 36.63
       },
       {
-        "id": "iyOXqXnC_no",
-        "title": "Groomer charges $250, then saves pup from salon fire \u2013 karma strikes!",
-        "views": 932,
-        "avg_view_pct": 34.09
+        "id": "5Y9CGHBb1A4",
+        "title": "Magician\u2019s $50 Tower Collapse Leads to Instant Arrest\u2014Karma Strikes Live!",
+        "views": 894,
+        "avg_view_pct": 28.63
       },
       {
-        "id": "jH4Hvp6ryoQ",
-        "title": "$20 Tip Triggers Dryer Disaster and Catches a Laundry Thief in the Act",
-        "views": 620,
-        "avg_view_pct": 30.04
+        "id": "XdJnLJ7xNNM",
+        "title": "$87 Pizza Price Leads to Roof Collapse\u2014My Tip Saved Lives?",
+        "views": 492,
+        "avg_view_pct": 26.950000000000003
       },
       {
         "id": "CoN3AfMDhcc",
@@ -10172,12 +10332,6 @@
         "avg_view_pct": 25.900000000000002
       },
       {
-        "id": "SM5U1sAchDQ",
-        "title": "Parking Ticket Man Saves Me From Falling Concrete\u2014Karma Strikes!",
-        "views": 275,
-        "avg_view_pct": 28.89
-      },
-      {
         "id": "mz2wDTUD13s",
         "title": "They scammed my yard",
         "views": 267,
@@ -10188,75 +10342,81 @@
         "title": "Karma Burns the Greedy Sushi Owner\u2014Watch the Fire Reveal the Truth!",
         "views": 250,
         "avg_view_pct": 68.95
+      },
+      {
+        "id": "YkUSJeb40lA",
+        "title": "5\u2011Star Driver Gets a Jump, but Karma\u2019s Got a Surprise Charge",
+        "views": 232,
+        "avg_view_pct": 23.73
       }
     ],
     "hp04_veteran_kindness": [
       {
         "id": "ZYMUCGhiBYE",
         "title": "When a Diner\u2019s Free\u2011Meal Promise Turns Into a Veteran\u2019s Heart\u2011warming Reunion",
-        "views": 1555,
+        "views": 1556,
         "avg_view_pct": 60.04999999999999
       },
       {
         "id": "psfmuGnzqUc",
         "title": "How a grease\u2011stained mechanic gave a veteran a new life with one electric ride",
-        "views": 1220,
+        "views": 1221,
         "avg_view_pct": 64.34
       },
       {
         "id": "TVG5dknBnCY",
         "title": "A Free Meal on Route\u202f66 Changes a Veteran\u2019s Life\u2014What He Found Inside the Cup?",
-        "views": 1131,
+        "views": 1132,
         "avg_view_pct": 55.11000000000001
       },
       {
         "id": "SEw6L46EPbI",
         "title": "A Soldier\u2019s Name Sparks a Small\u2011Town Miracle\u2014You Won\u2019t Believe Who Pays His Tuition",
-        "views": 1113,
+        "views": 1114,
         "avg_view_pct": 44.38
       },
       {
         "id": "VwCKu2w8ekU",
         "title": "No quotes around the",
-        "views": 1106,
+        "views": 1111,
         "avg_view_pct": 59.650000000000006
       },
       {
         "id": "ZnEYwp3mclQ",
         "title": "Veteran Gets Surprise Choir Reunion in Library Thanks to a Kind Librarian",
-        "views": 1099,
-        "avg_view_pct": 126.81
+        "views": 1110,
+        "avg_view_pct": 126.9
       },
       {
         "id": "xYArdd75RMU",
         "title": "Veteran\u2019s surprise home ramp: How a small-town clerk turned gratitude into safety?",
-        "views": 1087,
+        "views": 1088,
         "avg_view_pct": 76.76
       },
       {
         "id": "sNkvifQhTwc",
         "title": "Veteran Returns Home After a Stranger\u2019s $212 Gift\u2014You Won\u2019t Believe What Happens Next",
-        "views": 1071,
+        "views": 1072,
         "avg_view_pct": 59.58
+      },
+      {
+        "id": "nbk4X4twaUw",
+        "title": "How a $12 String Repair Sparked an Unexpected Band Reunion at a Diner",
+        "views": 1026,
+        "avg_view_pct": 35.98
       },
       {
         "id": "Qt0hhvKCZKw",
         "title": "Veteran\u2019s surprise hike: old squad reunites on the Blue Ridge for an unexpected salute",
-        "views": 1006,
+        "views": 1007,
         "avg_view_pct": 40.41
-      },
-      {
-        "id": "N0I7ZIzmq_k",
-        "title": "When a Truck Saves a Life Twice\u2014A Veteran\u2019s Reunion You Must See",
-        "views": 970,
-        "avg_view_pct": 44.48
       }
     ],
     "hp06_literary_analysis": [
       {
         "id": "v6285qInf64",
         "title": "The Pocketwatch That Swallows Memory\u2014What Happens When Time Stops?",
-        "views": 1082,
+        "views": 1083,
         "avg_view_pct": 33.29
       },
       {
@@ -10284,10 +10444,16 @@
         "avg_view_pct": 33.85
       },
       {
+        "id": "OhudGuWjI8s",
+        "title": "How a single paper bird controls",
+        "views": 383,
+        "avg_view_pct": 41.04
+      },
+      {
         "id": "mz5dCSE6gRY",
         "title": "How Murakami\u2019s Lanterns Map Memory and Uncover Hidden Truths?",
-        "views": 342,
-        "avg_view_pct": 37.15
+        "views": 343,
+        "avg_view_pct": 36.98
       },
       {
         "id": "3Mcg587HRSI",
@@ -10306,20 +10472,14 @@
         "title": "The cracked violin that fuels a secret resistance in occupied France\u2014how does it work?",
         "views": 255,
         "avg_view_pct": 39.52
-      },
-      {
-        "id": "sjN1iCmTKCo",
-        "title": "How a Cracked 1970s Vinyl Sparks a Bronx\u2011Wide Rebellion in Jemisin\u2019s Latest Novel",
-        "views": 235,
-        "avg_view_pct": 65.51
       }
     ],
     "hp07_senior_longevity": [
       {
         "id": "6cmyIZHhmnw",
         "title": "How a $135\u202fMillion Ad Bill Sank Boo.com in One Weekend",
-        "views": 1011,
-        "avg_view_pct": 26.400000000000002
+        "views": 1004,
+        "avg_view_pct": 26.450000000000003
       },
       {
         "id": "bmwHEl9ZwfY",
@@ -10330,7 +10490,7 @@
       {
         "id": "s5TNGs7Nnr4",
         "title": "Morrisons' 40% Crash: How One Glitch Triggered a Retail Empire's Collapse",
-        "views": 238,
+        "views": 239,
         "avg_view_pct": 39.08
       },
       {
@@ -10352,10 +10512,10 @@
         "avg_view_pct": 41.64
       },
       {
-        "id": "x4IUQMhWdSA",
-        "title": "Intergenerational Volunteering for Seniors: Boosting Purpose, Immunity, and Longevity",
-        "views": 124,
-        "avg_view_pct": 223.00999999999996
+        "id": "vxc7a3QcdUk",
+        "title": "Why a $1.75B Short\u2011Form Streaming Dream Crashed in 3 Months?",
+        "views": 127,
+        "avg_view_pct": 20.43
       },
       {
         "id": "awRAukScBVk",
@@ -10366,7 +10526,7 @@
       {
         "id": "1REIqZnLfXU",
         "title": "Why Hertz\u2019s $19\u202fB Bankruptcy Shocked the Auto Industry",
-        "views": 106,
+        "views": 107,
         "avg_view_pct": 58.489999999999995
       },
       {
@@ -10408,34 +10568,34 @@
         "avg_view_pct": 23.23
       },
       {
+        "id": "fRkKMZTadlA",
+        "title": "What Does \u201cHit the Nail on the Head\u201d Really Mean? Learn the Exact Phrase!",
+        "views": 113,
+        "avg_view_pct": 41.02
+      },
+      {
+        "id": "fZox7jWgbh8",
+        "title": "Cut to the Chase? Master This Powerful English Phrase in 30 Seconds!",
+        "views": 112,
+        "avg_view_pct": 227.11
+      },
+      {
         "id": "DDD0tdsBx74",
         "title": "Why Do We Keep \u201cBeating Around the Bush\u201d? Learn the Real Meaning in 30 Seconds!",
         "views": 101,
         "avg_view_pct": 27.250000000000004
       },
       {
+        "id": "hDwZhuSuWSs",
+        "title": "What does \u201chit the jackpot\u201d really mean? Discover the surprising everyday wins!",
+        "views": 99,
+        "avg_view_pct": 29.7
+      },
+      {
         "id": "9kuZi2qjL_A",
         "title": "What Does \u201cHit the Books\u201d Really Mean? \ud83e\udd14",
-        "views": 88,
-        "avg_view_pct": 380.72
-      },
-      {
-        "id": "GZ5FLjPofvs",
-        "title": "The secret word that makes you sound genuinely excited about the future!",
-        "views": 87,
-        "avg_view_pct": 212.41
-      },
-      {
-        "id": "WP7dCVArGWs",
-        "title": "What Does \u201cHit the Road\u201d Actually Mean? Learn This Travel Idiom Fast",
-        "views": 87,
-        "avg_view_pct": 32.61
-      },
-      {
-        "id": "J-3gPlRfzag",
-        "title": "What Does \u201cTake the Plunge\u201d Really Mean? Find Out!",
-        "views": 85,
-        "avg_view_pct": 46.36
+        "views": 89,
+        "avg_view_pct": 347.29
       }
     ],
     "ch01_ai_asmr": [
@@ -10496,7 +10656,7 @@
       {
         "id": "dlkqkAF70nQ",
         "title": "Sapphire Slime Meets Frosted Onyx: The Hypnotic Sound You\u2019ve Never Heard",
-        "views": 149,
+        "views": 150,
         "avg_view_pct": 20.71
       }
     ],
@@ -10504,7 +10664,7 @@
       {
         "id": "U4KGiCQZvC8",
         "title": "How Karna\u2019s Stuck Wheel Became His Deadliest Weapon\u3010Mythic Twist\u3011",
-        "views": 911,
+        "views": 912,
         "avg_view_pct": 30.740000000000002
       },
       {
@@ -10526,22 +10686,28 @@
         "avg_view_pct": 98.79
       },
       {
-        "id": "Plkt_22bdRY",
-        "title": "How Ganga\u2019s Secret Vow Turned a Devastating Flood into the Pandavas\u2019 Salvation?",
-        "views": 552,
-        "avg_view_pct": 39.85
+        "id": "ezszVSMB61w",
+        "title": "How a Cosmic Turtle Saved the Dharmic King from a Deadly Swamp",
+        "views": 596,
+        "avg_view_pct": 36.73
       },
       {
-        "id": "l9IVG1ECMxM",
-        "title": "How a newborn\u2019s flute quieted the raging Ganga river?",
-        "views": 552,
-        "avg_view_pct": 81.46
+        "id": "Plkt_22bdRY",
+        "title": "How Ganga\u2019s Secret Vow Turned a Devastating Flood into the Pandavas\u2019 Salvation?",
+        "views": 554,
+        "avg_view_pct": 40.44
       },
       {
         "id": "YZ0U2VckiwY",
         "title": "Yudhishthira\u2019s Secret Vow That Saved a Kingdom\u2014What He Swore to Dharma?",
         "views": 525,
         "avg_view_pct": 45.41
+      },
+      {
+        "id": "DE52PV5r5I0",
+        "title": "How a Moonlit Lotus Stopped a Deadly Avalanche to Save Draupadi\u2019s Unborn Child",
+        "views": 324,
+        "avg_view_pct": 33.87
       },
       {
         "id": "SChe9Um634I",
@@ -10552,21 +10718,15 @@
       {
         "id": "vHQdY1kFkGM",
         "title": "How a single whisper stopped a fire\u2011born demon and saved Draupadi!",
-        "views": 283,
+        "views": 284,
         "avg_view_pct": 30.97
-      },
-      {
-        "id": "RmX159N7XCg",
-        "title": "How a hidden princess turned the tide against Bhishma\u2019s invincibility",
-        "views": 247,
-        "avg_view_pct": 73.46
       }
     ],
     "ch06_eastern_philosophy": [
       {
         "id": "vYWJyIY9o04",
         "title": "When Rain Rises: How a Monk Found Effortless Balance by Letting Go",
-        "views": 918,
+        "views": 919,
         "avg_view_pct": 65
       },
       {
@@ -10578,8 +10738,8 @@
       {
         "id": "vQheGds883Q",
         "title": "How a cracked incense bowl taught a barista to silence the chaos",
-        "views": 598,
-        "avg_view_pct": 34.02
+        "views": 600,
+        "avg_view_pct": 33.98
       },
       {
         "id": "Vd_PRPuRh1c",
@@ -10590,8 +10750,8 @@
       {
         "id": "sh7Z_roAOOM",
         "title": "What Happens When a Cracked Teacup Starts Singing?",
-        "views": 508,
-        "avg_view_pct": 29.770000000000003
+        "views": 509,
+        "avg_view_pct": 29.67
       },
       {
         "id": "DGNTXHgXtEM",
@@ -10602,8 +10762,8 @@
       {
         "id": "i3G5kliD2CI",
         "title": "The Stone That Said \u201cI\u2019m Weightless\u201d \u2013 What the Monk Learned About Our Hidden Burdens",
-        "views": 396,
-        "avg_view_pct": 65.44
+        "views": 397,
+        "avg_view_pct": 65
       },
       {
         "id": "IiFxYT_3cwI",
@@ -10618,10 +10778,10 @@
         "avg_view_pct": 51.68000000000001
       },
       {
-        "id": "tg19wKoJqQA",
-        "title": "When a Lotus Grows Upside\u2011Down, How Does a Wrong Subway Change Everything?",
-        "views": 248,
-        "avg_view_pct": 52.51
+        "id": "7Mh98HARl6c",
+        "title": "When a coffee cup shatters, the secret to instant focus unfolds...",
+        "views": 273,
+        "avg_view_pct": 61.08
       }
     ]
   }
